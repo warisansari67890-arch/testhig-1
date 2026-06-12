@@ -1,0 +1,153 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+#navbar{
+  height: 60px;
+  width: 800px;
+  background-color:#0f1111;
+  padding-left: 20px;
+  position: fixed;
+  z-index: 1;
+}
+#hdg{
+  display:inline;
+margin-right: 100px;
+color: white;
+
+}
+#link{color: white;
+font-size: 15px;
+}
+a{
+  margin-right: 30px;
+  text-decoration: none;
+}
+#button{
+   padding: 4px 15px;
+    font-size: 10px;
+    font-weight: bold;
+  margin-left: 50px;
+  background-color: gray;
+   border: 2px solid white;
+    border-radius: 20px;
+    cursor: pointer;
+  
+}
+.register{
+  padding: 4px 15px;
+    font-size: 10px;
+    font-weight: bold;
+    border: 2px solid white;
+    border-radius: 20px;
+    cursor: pointer;
+    background-color:red
+
+}
+#register{
+  color: white;
+  background-color:black;
+}
+
+#img-style{
+color: white;
+height: 500PX;
+background-image: url(./image_processor.webp);
+background-size: cover;
+text-align:center;
+z-index: 2;
+display: block;
+
+
+
+}
+#text{
+
+padding-top: 15% ;
+width: 300px;
+padding: center;
+padding-left: 30px;
+margin-left: 30%;
+
+}
+header{
+  margin-top: 0;
+  padding: 0;
+}
+.Expolre-btn{
+  padding: 8px 25px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    background: transparent;
+    border: 2px solid white;
+    border-radius: 30px;
+    cursor: pointer;
+}
+.hading{
+  display: block;
+  
+  height: 900px; 
+  width: 810px;
+  background-color: rgba(128, 128, 128, 0.301);
+
+}
+.hading-text{
+  width: 300px;
+  height: 250px;
+padding-left: 25px;
+}
+.yallow{
+  color: gold;
+}
+.trip-btn{
+    background-color: #111;
+    color: white;
+    border: 2px solid #F4C542;
+    border-radius: 30px;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.trip-btn:hover{
+    background-color: #F4C542;
+    color: black;
+}
+[1:14 pm, 11/06/2026] ANSARI 🥰❤‍🔥: </button>
+[1:32 pm, 11/06/2026] ANSARI 🥰❤‍🔥: .card{
+    width: 300px;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+*{
+    padding: 0%;
+    margin: 0%;
+    text-transform: capitalize;
+   
+}
+
+
+#content{
+    display: flex;
+    gap: 20px;
+}
+figure{ 
+    background-color:white;
+    margin-top: 0px;
+    text-align: left;
+    margin-left: 5px;
+    border: solid 10px white;
+    border-radius: 7%;
+   
+}
+footer{
+  background-color: #0f1111;
+  color: white;
+  text-align: center;
+}
